@@ -19,3 +19,7 @@ __pycache__/
 
 # Database
 *.db
+
+# Dataset files
+data/raw/
+data/processed/
