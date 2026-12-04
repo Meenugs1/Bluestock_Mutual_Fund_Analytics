@@ -1,0 +1,23 @@
+
+FUND HOUSE PERFORMANCE COMPARISON
+
+1. Mirae Asset MF has the highest average 3-year CAGR
+   of 25.97% and average fund score of 71.12.
+
+2. DSP Mutual Fund ranks second in average CAGR
+   at 23.97%, but third in average fund score.
+
+3. ICICI Prudential MF ranks third in average CAGR
+   at 20.81% and second in average fund score.
+
+4. Aditya Birla Sun Life MF has the lowest average
+   CAGR at 10.37%.
+
+5. Fund-house rankings differ when comparing CAGR
+   and the overall fund score.
+
+LIMITATIONS:
+- Each fund house has only 3-5 schemes in this dataset.
+- Fund houses have different scheme-category compositions.
+- Historical performance does not guarantee future returns.
+- This analysis is educational, not investment advice.

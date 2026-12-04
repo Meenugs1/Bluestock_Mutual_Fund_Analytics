@@ -1,0 +1,44 @@
+
+DIRECT VS REGULAR MUTUAL FUND ANALYSIS
+======================================
+
+Number of matched fund pairs: 7
+
+1. AVERAGE 3-YEAR RETURNS
+------------------------
+Direct Plans: 14.57%
+Regular Plans: 14.94%
+
+Difference: -0.37 percentage points.
+Regular plans showed slightly higher average returns.
+
+2. AVERAGE EXPENSE RATIOS
+-------------------------
+Direct Plans: 0.76%
+Regular Plans: 1.50%
+
+Direct plans have lower average expense ratios.
+
+3. KEY FINDINGS
+---------------
+- Direct plans have lower expense ratios.
+- Regular plans showed slightly higher average 3-year returns.
+- Direct plans had higher returns in 2 out of 7 pairs.
+- Regular plans had higher returns in 5 out of 7 pairs.
+- Average expense saving in direct plans: 0.73 percentage points.
+
+4. CONCLUSION
+-------------
+Direct plans generally have lower expense ratios because they
+do not include distributor commissions.
+
+In this dataset, regular plans showed slightly higher average
+3-year returns despite having higher expense ratios.
+
+These findings are based on only 7 matched fund pairs and
+should not be treated as investment recommendations.
+
+5. VISUALIZATIONS
+-----------------
+- direct_vs_regular_returns.png
+- direct_vs_regular_expenses.png
